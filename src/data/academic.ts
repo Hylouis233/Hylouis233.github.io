@@ -475,7 +475,7 @@ export const projects: ProjectItem[] = [
     repoUrl: 'https://github.com/Hylouis233/ODE-Petri-Chikungunya',
     type: 'research-code',
     featured: true,
-    stars: 0,
+    stars: 1,
     tags: ['Mechanistic modelling', 'ODE', 'Petri Net', 'Outbreak analysis'],
     impactSummary: {
       en: 'Dual-model outbreak analysis workflow linking mechanistic interpretation, intervention phases, and manuscript development.',
