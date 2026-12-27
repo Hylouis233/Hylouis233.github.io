@@ -646,7 +646,7 @@ export const projects: ProjectItem[] = [
     },
     repoUrl: 'https://github.com/Hylouis233/phsciencedata_crawler_region',
     type: 'research-code',
-    stars: 6,
+    stars: 7,
     tags: ['Public health data', 'Crawler', 'Regional surveillance', 'Fujian'],
   },
   {
